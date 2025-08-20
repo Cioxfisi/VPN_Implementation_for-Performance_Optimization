@@ -1,1 +1,7 @@
 # VPN_Implementation_for_Performance_Optimization
+### Disclaimer:
+Aus datenschutz- und sicherheitsrechtlichen Gründen wurden in dieser Dokumentation sämtliche IP-Adressen sowie interne Namen (z. B. Hostnamen, Benutzernamen, Zertifikatsnamen) durch RFC-1918- und RFC-5737-konforme Beispielwerte ersetzt. Diese dienen ausschließlich der Veranschaulichung und spiegeln nicht die reale Netzwerkkonfiguration wider.
+
+All IP addresses and internal names shown in this repository are sanitized and replaced with RFC-compliant example values. They do not represent the real production environment.
+
+## You can find a German version of the documentation in the PDF file in this project.
