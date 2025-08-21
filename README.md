@@ -4,4 +4,4 @@ Aus datenschutz- und sicherheitsrechtlichen Gründen wurden in dieser Dokumentat
 
 All IP addresses and internal names shown in this repository are sanitized and replaced with RFC-compliant example values. They do not represent the real production environment.
 
-## You can find a German version of the documentation in the PDF file in this project.
+[## You can find a German version of the documentation in the PDF file in this project.](https://github.com/Cioxfisi/VPN_Implementation_for_Performance_Optimization/blob/b7b5360cc51daf0c93d49a32ac1bbb876a7d8f54/Git_mplementierung_einer%20VPN-Loesung_Performance-Optimierung.pdf)
